@@ -1,19 +1,108 @@
 {
-  "posts": [
+  "users": [
     {
       "id": 1,
-      "title": "json-server",
-      "author": "typicode"
-    }
-  ],
-  "comments": [
+      "role": "farmer",
+      "name": "Galatic Farm",
+      "address": "428 Yalendale St",
+      "email": "Galacticfarms2009Franklin.com",
+      "password": "GFyuiop123",
+    },
     {
-      "id": 1,
-      "body": "some comment",
-      "postId": 1
+      "id": 2,
+      "role": "farmer",
+      "name": "Whispering Pines Acres",
+      "address": "348 Ranch Rd",
+      "email": "WhisperingPines@gmail.com",
+      "password": "WPAcres@yahoo.com",
+    },
+    {
+      "id": 3,
+      "role": "farmer",
+      "name": "Golden Fields",
+      "address": "69 Bear Creek Rd",
+      "email": "info@GoldenFields.com",
+      "password": "GoldField2008!",
+    },
+    {
+      "id": 4,
+      "role": "farmer",
+      "name": "South Haven Acres",
+      "address": "5051 Cross Rd",
+      "email": "GoldenAcres@gmail.com",
+      "password": "GoldenAcres2!",
+    },
+    {
+      "id": 5,
+      "role": "farmer",
+      "name": "Ridgeside Farms",
+      "address": "901 Eagle Rd",
+      "email": "info@RidgesideFarms.com",
+      "password": "RidgesideFarms!",
+    }
+    {
+      "id": 4,
+      "role": "restaurant",
+      "name": "Bluefin Prime",
+      "address": "689 Windsor Way",
+      "email": "BluefinPrime@gmail.com",
+      "password": "BFP123!",
+    },
+    {
+      "id": 5,
+      "role": "restaurant",
+      "name": "The Grub Shack",
+      "address": "1097 Front St",
+      "email": "TheGrubShack@gmail.com",
+      "password": "T2003GShack**",
+    },
+    {
+      "id": 6,
+      "role": "restaurant",
+      "name": "Ciao Divinci",
+      "address": "992 West Main St",
+      "email": "CiaoDivinci@gmail.com",
+      "password": "CDivinci2003!",
+    },
+    {
+      "id": 7,
+      "role": "restaurant",
+      "name": "Creme De La Creme",
+      "address": "1301 NW 3rd Ave",
+      "email": "customerservice@CremeDeLaCreme.com",
+      "password": "CDLC22001_",
+    },
+    {
+      "id": 8,
+      "role": "restaurant",
+      "name": "Sophia's Treats",
+      "address": "564 Taperman Ln",
+      "email": "GetaTreats@SophiasTreats.com",
+      "password": "TNashville1243?*",
     }
   ],
-  "profile": {
-    "name": "typicode"
+ 
+  "compostTypes": [
+    {
+    "id":1,
+    "description": "Eggshells"
+  },
+  {
+    "id": 2,
+    "description": "Fruit"
+  },
+  {
+    "id": 3,
+    "description": "Vegetables"
+  },
+  {
+    "id": 4,
+    "description": "Coffee Grounds"
+  },
+  {
+    "id": 5,
+    "description": "Tea Leaves and Tea Bags"
   }
+  ]
 }
+
