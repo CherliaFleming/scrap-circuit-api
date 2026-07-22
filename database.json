@@ -6,7 +6,7 @@
       "name": "Galatic Farm",
       "address": "428 Yalendale St",
       "email": "Galacticfarms2009Franklin.com",
-      "password": "GFyuiop123",
+      "password": "GFyuiop123"
     },
     {
       "id": 2,
@@ -14,7 +14,7 @@
       "name": "Whispering Pines Acres",
       "address": "348 Ranch Rd",
       "email": "WhisperingPines@gmail.com",
-      "password": "WPAcres@yahoo.com",
+      "password": "WPAcres@yahoo.com"
     },
     {
       "id": 3,
@@ -22,7 +22,7 @@
       "name": "Golden Fields",
       "address": "69 Bear Creek Rd",
       "email": "info@GoldenFields.com",
-      "password": "GoldField2008!",
+      "password": "GoldField2008!"
     },
     {
       "id": 4,
@@ -30,7 +30,7 @@
       "name": "South Haven Acres",
       "address": "5051 Cross Rd",
       "email": "GoldenAcres@gmail.com",
-      "password": "GoldenAcres2!",
+      "password": "GoldenAcres2!"
     },
     {
       "id": 5,
@@ -38,71 +38,116 @@
       "name": "Ridgeside Farms",
       "address": "901 Eagle Rd",
       "email": "info@RidgesideFarms.com",
-      "password": "RidgesideFarms!",
-    }
-    {
-      "id": 4,
-      "role": "restaurant",
-      "name": "Bluefin Prime",
-      "address": "689 Windsor Way",
-      "email": "BluefinPrime@gmail.com",
-      "password": "BFP123!",
-    },
-    {
-      "id": 5,
-      "role": "restaurant",
-      "name": "The Grub Shack",
-      "address": "1097 Front St",
-      "email": "TheGrubShack@gmail.com",
-      "password": "T2003GShack**",
+      "password": "RidgesideFarms!"
     },
     {
       "id": 6,
       "role": "restaurant",
-      "name": "Ciao Divinci",
-      "address": "992 West Main St",
-      "email": "CiaoDivinci@gmail.com",
-      "password": "CDivinci2003!",
+      "name": "Bluefin Prime",
+      "address": "689 Windsor Way",
+      "email": "BluefinPrime@gmail.com",
+      "password": "BFP123!"
     },
     {
       "id": 7,
       "role": "restaurant",
-      "name": "Creme De La Creme",
-      "address": "1301 NW 3rd Ave",
-      "email": "customerservice@CremeDeLaCreme.com",
-      "password": "CDLC22001_",
+      "name": "The Grub Shack",
+      "address": "1097 Front St",
+      "email": "TheGrubShack@gmail.com",
+      "password": "T2003GShack**"
     },
     {
       "id": 8,
       "role": "restaurant",
+      "name": "Ciao Divinci",
+      "address": "992 West Main St",
+      "email": "CiaoDivinci@gmail.com",
+      "password": "CDivinci2003!"
+    },
+    {
+      "id": 9,
+      "role": "restaurant",
+      "name": "Creme De La Creme",
+      "address": "1301 NW 3rd Ave",
+      "email": "customerservice@CremeDeLaCreme.com",
+      "password": "CDLC22001_"
+    },
+    {
+      "id": 10,
+      "role": "restaurant",
       "name": "Sophia's Treats",
       "address": "564 Taperman Ln",
       "email": "GetaTreats@SophiasTreats.com",
-      "password": "TNashville1243?*",
+      "password": "TNashville1243?*"
     }
   ],
- 
   "compostTypes": [
     {
-    "id":1,
-    "description": "Eggshells"
-  },
-  {
-    "id": 2,
-    "description": "Fruit"
-  },
-  {
-    "id": 3,
-    "description": "Vegetables"
-  },
-  {
-    "id": 4,
-    "description": "Coffee Grounds"
-  },
-  {
-    "id": 5,
-    "description": "Tea Leaves and Tea Bags"
-  }
+      "id": 1,
+      "description": "Eggshells"
+    },
+    {
+      "id": 2,
+      "description": "Fruit"
+    },
+    {
+      "id": 3,
+      "description": "Vegetables"
+    },
+    {
+      "id": 4,
+      "description": "Coffee Grounds"
+    },
+    {
+      "id": 5,
+      "description": "Tea Leaves and Tea Bags"
+    }
+   ],
+  "schedules": [ 
+    {
+      "id": 1,
+      "farmId": 2,
+      "restaurantId": 10, 
+      "type": "Drop-Off",
+      "date": "06/01/2026",
+      "compostId": 1,
+      "status": "Completed"
+    },
+    {
+      "id": 2,
+      "farmId": 5,
+      "restaurantId": 6, 
+      "type": "Pick-Up",
+      "date": "06/08/2026",
+      "compostId": 2,
+      "status": "Denied"
+    },
+    {
+      "id": 3,
+      "farmId": 4,
+      "restaurantId": 8, 
+      "type": "Drop-Off",
+      "date": "06/14/2026",
+      "compostId": 3,
+      "status": "Completed"
+    },
+    {
+      "id": 4,
+      "farmId": 1,
+      "restaurantId": 7, 
+      "type": "Pick-Up",
+      "date": "06/23/2026",
+      "compostId": 4,
+      "status": "Scheduled"
+    },
+    {
+      "id": 5,
+      "farmId": 2,
+      "restaurantId": 9, 
+      "type": "Pick-Up",
+      "date": "06/26/2026",
+      "compostId": 5,
+      "status": "Denied"
+    }
   ]
 }
-
