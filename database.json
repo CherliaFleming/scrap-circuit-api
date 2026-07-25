@@ -5,6 +5,7 @@
       "role": "farmer",
       "name": "Galatic Farm",
       "address": "428 Yalendale St",
+      "phone": "615-344-5555",
       "email": "Galacticfarms2009Franklin.com",
       "password": "GFyuiop123"
     },
@@ -13,6 +14,7 @@
       "role": "farmer",
       "name": "Whispering Pines Acres",
       "address": "348 Ranch Rd",
+      "phone": "615-900-0989",
       "email": "WhisperingPines@gmail.com",
       "password": "WPAcres@yahoo.com"
     },
@@ -21,6 +23,7 @@
       "role": "farmer",
       "name": "Golden Fields",
       "address": "69 Bear Creek Rd",
+      "phone": "615-375-3423",
       "email": "info@GoldenFields.com",
       "password": "GoldField2008!"
     },
@@ -29,6 +32,7 @@
       "role": "farmer",
       "name": "South Haven Acres",
       "address": "5051 Cross Rd",
+      "phone": "615-999-3434",
       "email": "GoldenAcres@gmail.com",
       "password": "GoldenAcres2!"
     },
@@ -37,6 +41,7 @@
       "role": "farmer",
       "name": "Ridgeside Farms",
       "address": "901 Eagle Rd",
+      "phone": "629-342-7778",
       "email": "info@RidgesideFarms.com",
       "password": "RidgesideFarms!"
     },
@@ -45,6 +50,7 @@
       "role": "restaurant",
       "name": "Bluefin Prime",
       "address": "689 Windsor Way",
+      "phone": "629-900-7878",
       "email": "BluefinPrime@gmail.com",
       "password": "BFP123!"
     },
@@ -53,6 +59,7 @@
       "role": "restaurant",
       "name": "The Grub Shack",
       "address": "1097 Front St",
+      "phone": "615-400-3334",
       "email": "TheGrubShack@gmail.com",
       "password": "T2003GShack**"
     },
@@ -61,6 +68,7 @@
       "role": "restaurant",
       "name": "Ciao Divinci",
       "address": "992 West Main St",
+      "phone": "281-330-8004",
       "email": "CiaoDivinci@gmail.com",
       "password": "CDivinci2003!"
     },
@@ -69,6 +77,7 @@
       "role": "restaurant",
       "name": "Creme De La Creme",
       "address": "1301 NW 3rd Ave",
+      "phone": "615-200-9090",
       "email": "customerservice@CremeDeLaCreme.com",
       "password": "CDLC22001_"
     },
@@ -77,6 +86,7 @@
       "role": "restaurant",
       "name": "Sophia's Treats",
       "address": "564 Taperman Ln",
+      "phone": "629-800-2020",
       "email": "GetaTreats@SophiasTreats.com",
       "password": "TNashville1243?*"
     }
