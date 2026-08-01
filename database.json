@@ -6,7 +6,7 @@
       "name": "Galatic Farm",
       "address": "428 Yalendale St",
       "phone": "615-344-5555",
-      "email": "Galacticfarms2009Franklin.com",
+      "email": "Galacticfarms2009Franklin@outlook.com",
       "password": "GFyuiop123"
     },
     {
@@ -89,6 +89,42 @@
       "phone": "629-800-2020",
       "email": "GetaTreats@SophiasTreats.com",
       "password": "TNashville1243?*"
+    },
+    {
+      "role": "",
+      "name": "",
+      "address": "",
+      "phone": "",
+      "email": "",
+      "password": "",
+      "id": 11
+    },
+    {
+      "role": "",
+      "name": "",
+      "address": "",
+      "phone": "",
+      "email": "",
+      "password": "",
+      "id": 12
+    },
+    {
+      "role": "restaurant",
+      "name": "",
+      "address": "",
+      "phone": "",
+      "email": "",
+      "password": "",
+      "id": 13
+    },
+    {
+      "role": "farmer",
+      "name": "",
+      "address": "",
+      "phone": "",
+      "email": "",
+      "password": "",
+      "id": 14
     }
   ],
   "compostTypes": [
@@ -112,52 +148,52 @@
       "id": 5,
       "description": "Tea Leaves and Tea Bags"
     }
-   ],
-  "schedules": [ 
+  ],
+  "schedules": [
     {
       "id": 1,
       "farmId": 2,
-      "restaurantId": 10, 
+      "restaurantId": 10,
       "type": "Drop-Off",
-      "date": "06/01/2026",
+      "date": "07/01/2026",
       "compostId": 1,
-      "status": "Completed"
+      "status": "Scheduled"
     },
     {
       "id": 2,
       "farmId": 5,
-      "restaurantId": 6, 
+      "restaurantId": 6,
       "type": "Pick-Up",
-      "date": "06/08/2026",
+      "date": "07/08/2026",
       "compostId": 2,
-      "status": "Denied"
+      "status": "Scheduled"
     },
     {
       "id": 3,
       "farmId": 4,
-      "restaurantId": 8, 
+      "restaurantId": 8,
       "type": "Drop-Off",
-      "date": "06/14/2026",
+      "date": "07/14/2026",
       "compostId": 3,
-      "status": "Completed"
+      "status": "Scheduled"
     },
     {
       "id": 4,
       "farmId": 1,
-      "restaurantId": 7, 
+      "restaurantId": 7,
       "type": "Pick-Up",
-      "date": "06/23/2026",
+      "date": "07/23/2026",
       "compostId": 4,
       "status": "Scheduled"
     },
     {
       "id": 5,
       "farmId": 2,
-      "restaurantId": 9, 
+      "restaurantId": 9,
       "type": "Pick-Up",
-      "date": "06/26/2026",
+      "date": "07/26/2026",
       "compostId": 5,
-      "status": "Denied"
+      "status": "Completed"
     }
   ]
 }
